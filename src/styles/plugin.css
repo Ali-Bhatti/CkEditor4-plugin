@@ -1,0 +1,352 @@
+/**
+ * CKEditor 4 Custom Plugin Styles
+ * Provides styling for custom buttons, widgets, and formatting
+ */
+
+/* Custom Button Styles */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    text-decoration: none;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+    background-color: #007cba;
+    border-color: #007cba;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #005a87;
+    border-color: #005a87;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #545b62;
+    border-color: #545b62;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #1e7e34;
+    border-color: #1e7e34;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #e0a800;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: white;
+}
+
+.btn-info:hover {
+    background-color: #138496;
+    border-color: #138496;
+}
+
+.btn-sm {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.btn-lg {
+    padding: 12px 24px;
+    font-size: 16px;
+}
+
+/* Custom Widget Styles */
+.custom-widget {
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.widget-bordered {
+    border: 2px solid #e9ecef;
+}
+
+.widget-shadowed {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.widget-rounded {
+    border-radius: 15px;
+}
+
+.widget-colored {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.widget-center {
+    text-align: center;
+}
+
+.widget-right {
+    text-align: right;
+}
+
+.widget-full {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Widget Type Specific Styles */
+.widget-info-box {
+    background-color: #f8f9fa;
+    border-left: 4px solid #007cba;
+}
+
+.widget-info-box h4 {
+    margin-top: 0;
+    color: #007cba;
+}
+
+.widget-cta {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.widget-cta h3 {
+    margin-top: 0;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: white;
+    color: #667eea;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.widget-testimonial {
+    background-color: #f8f9fa;
+    border-left: 4px solid #28a745;
+    font-style: italic;
+}
+
+.widget-testimonial blockquote {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.widget-testimonial cite {
+    font-style: normal;
+    font-weight: bold;
+    color: #6c757d;
+}
+
+.widget-pricing {
+    background-color: white;
+    border: 2px solid #e9ecef;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.widget-pricing:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.widget-pricing h3 {
+    margin-top: 0;
+    color: #007cba;
+    font-size: 24px;
+}
+
+.widget-pricing .price {
+    font-size: 36px;
+    font-weight: bold;
+    color: #28a745;
+    margin: 15px 0;
+}
+
+.widget-pricing .features {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.widget-pricing .features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.widget-pricing .features li:last-child {
+    border-bottom: none;
+}
+
+.pricing-button {
+    display: inline-block;
+    background-color: #007cba;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+.pricing-button:hover {
+    background-color: #005a87;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Custom Format Styles */
+.custom-format {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: 500;
+}
+
+/* Shortcode Styles */
+[data-shortcode] {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    color: #495057;
+}
+
+/* File Upload Styles */
+.uploaded-file {
+    display: inline-block;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    margin: 5px;
+}
+
+.uploaded-file img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .custom-widget {
+        margin: 15px 0;
+        padding: 15px;
+    }
+    
+    .widget-cta {
+        padding: 20px;
+    }
+    
+    .widget-cta h3 {
+        font-size: 24px;
+    }
+    
+    .widget-pricing {
+        padding: 20px 15px;
+    }
+    
+    .btn {
+        display: block;
+        width: 100%;
+        margin: 4px 0;
+    }
+}
+
+/* Editor-specific styles */
+.cke_editable .custom-widget {
+    position: relative;
+}
+
+.cke_editable .custom-widget::before {
+    content: attr(data-widget);
+    position: absolute;
+    top: -20px;
+    left: 0;
+    background-color: #007cba;
+    color: white;
+    padding: 2px 8px;
+    font-size: 10px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Focus and hover states for editor */
+.cke_editable .custom-widget:hover {
+    outline: 2px dashed #007cba;
+    outline-offset: 2px;
+}
+
+.cke_editable .custom-widget:focus {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+} 
